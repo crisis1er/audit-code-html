@@ -1,0 +1,29 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires éditeur
+*~
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Logs
+*.log
+debug.log
+
+# Fichiers HTML audités (temporaires)
+*_audit.html
+*_test.html
+
+# Répertoires de travail
+tmp/
+temp/
