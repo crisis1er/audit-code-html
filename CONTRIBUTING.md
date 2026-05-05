@@ -1,17 +1,17 @@
 # Contributing to audit-code-html
 
 ## Bug Reports
-- Fournir la commande exacte utilisée
-- Joindre un extrait anonymisé du fichier HTML audité si possible
-- Préciser la version de Python et des dépendances (`pip show requests beautifulsoup4 lxml`)
+- Provide the exact command used
+- Include an anonymized excerpt of the audited HTML file if possible
+- Specify your Python version and dependency versions (`pip show requests beautifulsoup4 lxml`)
 
 ## Pull Requests
-- Créer une branche dédiée aux modifications
-- Tester avec un fichier HTML réel avant de soumettre
-- Respecter le style de code existant (type hints, dataclasses)
-- Mettre à jour `CHANGELOG.md` si nécessaire
+- Create a dedicated branch for your changes
+- Test with a real HTML file before submitting
+- Follow the existing code style (type hints, dataclasses)
+- Update `CHANGELOG.md` if needed
 
 ## Code Standards
 - Python 3.8+ compatible
-- Noms de variables explicites en anglais ou français cohérent avec le fichier existant
-- Pas de dépendances supplémentaires sans justification
+- Clear, consistent variable names
+- No additional dependencies without justification

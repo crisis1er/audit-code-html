@@ -10,14 +10,14 @@ Script:   /home/crisis/.local/bin/audit_html.py
 ## What's in this release
 
 ### Initial release
-- 67 critères d'audit HTML (SEO, OG, Twitter Card, JSON-LD, accessibilité, images, liens)
-- Analyse des versions linguistiques EN/FR via fichier GSC
-- Vérification en ligne optionnelle de tous les liens (DNS + HEAD HTTP)
-- Détection des balises parasites OverBlog
-- Gap analysis : liens internes non indexés par Google
-- Rapport terminal structuré avec icônes et statistiques
+- 67 HTML audit criteria (SEO, OG, Twitter Card, JSON-LD, accessibility, images, links)
+- EN/FR language version analysis via GSC file
+- Optional online verification of all links (DNS + HEAD HTTP)
+- Parasitic OverBlog tag detection
+- Gap analysis: internal links not indexed by Google
+- Structured terminal report with icons and statistics
 
-### Dépendances
+### Dependencies
 - Python 3.8+
 - requests, beautifulsoup4, lxml
 
