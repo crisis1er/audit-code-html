@@ -1,0 +1,28 @@
+# RELEASE — audit-code-html
+
+Version:  v1.0
+Date:     2026-05-05
+Platform: openSUSE Tumbleweed / Python 3.8+
+Script:   ~/.local/bin/audit_html.py
+
+---
+
+## What's in this release
+
+### Initial release
+- 67 HTML audit criteria (SEO, OG, Twitter Card, JSON-LD, accessibility, images, links)
+- EN/FR language version analysis via GSC file
+- Optional online verification of all links (DNS + HEAD HTTP)
+- Parasitic OverBlog tag detection
+- Gap analysis: internal links not indexed by Google
+- Structured terminal report with icons and statistics
+
+### Dependencies
+- Python 3.8+
+- requests, beautifulsoup4, lxml
+
+### Installation
+```bash
+cp audit_html.py ~/.local/bin/audit_html.py
+chmod 755 ~/.local/bin/audit_html.py
+```
